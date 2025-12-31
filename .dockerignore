@@ -1,0 +1,7 @@
+target/
+.git/
+.gitignore
+*.md
+.DS_Store
+Dockerfile
+.dockerignore
